@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio Dashboard de Neyll Franklin Vilchez Melendez - Ingeniero de Sistemas">
+    <title>Neyll Vilchez | Portafolio Profesional</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo17.png">
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        html,
+        body {
+            background-color: #050505;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets/img/logo17.png" alt="Neyll Logo" class="sidebar__logo-icon">
+                <h2 class="sidebar__logo-text">Neyll<span>.dev</span></h2>
+            </div>
+
+
+
+            <ul class="sidebar__list">
+                <li class="sidebar__item">
+                    <a href="index.html" class="sidebar__link">
+                        <i class='bx bxs-dashboard sidebar__icon'></i>
+                        <span>Resumen</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="experience.html" class="sidebar__link">
+                        <i class='bx bx-briefcase-alt-2 sidebar__icon'></i>
+                        <span>Experiencia</span>
+                    </a>
+                </li>
+                <li class="sidebar__item active">
+                    <a href="education.html" class="sidebar__link">
+                        <i class='bx bx-book-bookmark sidebar__icon'></i>
+                        <span>Educación</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="skills.html" class="sidebar__link">
+                        <i class='bx bx-bar-chart-alt-2 sidebar__icon'></i>
+                        <span>Habilidades</span>
+                    </a>
+                </li>
+            </ul>
+
+
+
+
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="topbar">
+                <div class="topbar__breadcrumbs">
+                    <div class="sidebar-toggle" id="sidebar-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
+                    <div class="breadcrumbs-text">
+                        <span class="text-muted">Portafolio</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <span class="active">Educación</span>
+                    </div>
+                </div>
+
+                <div class="topbar__actions">
+                    <div class="icon-btn"><i class='bx bx-help-circle'></i></div>
+                    <div class="icon-btn notification"><i class='bx bx-bell'></i></div>
+                    <img src="assets/img/profile_v5.png" alt="Profile" class="topbar__img">
+                    <a href="https://wa.me/51950299691" target="_blank" class="button button--whatsapp">
+                        <i class='bx bxl-whatsapp'></i> Contactar
+                    </a>
+                </div>
+            </header>
+
+            <!-- Education Section -->
+            <section class="education-section" id="education">
+                <div class="section-header" style="margin-bottom: 3rem;">
+                    <div>
+                        <h1 class="page-title" id="typewriter-title">Educación & Certificaciones</h1>
+                        <p class="page-subtitle" id="typewriter-subtitle">Formación académica y logros destacados</p>
+                    </div>
+                </div>
+
+                <div class="education-container" id="page-content">
+                    <!-- Main Degree -->
+                    <div class="card edu-card main-degree">
+                        <div class="edu-icon">
+                            <i class='bx bxs-graduation'></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">2019 - 2023 (Aprox)</span>
+                            <h2>Ingeniería de Sistemas</h2>
+                            <h3>Universidad Nacional Toribio Rodríguez de Mendoza (UNTRM)</h3>
+                            <p>Formación integral en desarrollo de software, gestión de proyectos y sistemas de
+                                información.</p>
+
+                            <div class="edu-badges">
+                                <span class="badge-up highlight"><i class='bx bx-trophy'></i> Primer Puesto de la
+                                    Promoción</span>
+                                <span class="badge-up"><i class='bx bx-star'></i> Egresado de Excelencia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Info / Idiomas -->
+                    <!-- Additional Info / Idiomas -->
+                    <div class="card edu-card">
+                        <div class="edu-icon">
+                            <i class='bx bx-world'></i>
+                        </div>
+                        <div class="edu-content">
+                            <h2>Idiomas</h2>
+                            <ul class="language-list" style="margin-top: 0.5rem;">
+                                <li>
+                                    <div class="lang-info">
+                                        <span class="lang-name"><strong>Español:</strong> Nativo</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 100%"></div>
+                                    </div>
+                                </li>
+                                <li style="margin-top: 1rem;">
+                                    <div class="lang-info">
+                                        <span class="lang-name"><strong>Inglés:</strong> Básico A1–A2 (240 hrs)</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 35%"></div>
+                                    </div>
+                                    <p
+                                        style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.5rem; line-height: 1.4;">
+                                        Certificado por el <strong>Centro de Idiomas de la UNTRM</strong> (Abril
+                                        2024).<br>
+                                        Nivel A1 - A2 según el Marco Común Europeo de Referencia (MCER). Curso de 240
+                                        horas aprobado satisfactoriamente.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Student Leadership -->
+                    <div class="card edu-card">
+                        <div class="edu-icon">
+                            <i class='bx bxs-group'></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">Abril 2024 - Abril 2025</span>
+                            <h2>Secretario de Asuntos Académicos</h2>
+                            <h3>Comité de Estudiantes - Ing. de Sistemas (UNTRM)</h3>
+                            <p>Elegido mediante Resolución de Decanato Nº 043-2024. Gestión y coordinación de
+                                actividades académicas para la escuela profesional.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certification: Ofimática -->
+                    <div class="card edu-card">
+                        <div class="edu-icon">
+                            <i class='bx bxl-microsoft'></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">Agosto 2024 - Noviembre 2024</span>
+                            <h2>Windows 11 y Ofimática 2021</h2>
+                            <h3>Universidad Nacional Toribio Rodríguez de Mendoza (UNTRM)</h3>
+                            <p>Curso aprobado con 78 horas pedagógicas. Dominio de Microsoft Word, Excel y PowerPoint
+                                2021.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certification: Networking -->
+                    <div class="card edu-card">
+                        <div class="edu-icon">
+                            <i class='bx bx-network-chart'></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">Noviembre 2024</span>
+                            <h2>Network Addressing and Basic Troubleshooting</h2>
+                            <h3>Cisco Networking Academy</h3>
+                            <p>Protocolos de capa física, direccionamiento IPv6, configuración de routers/switches Cisco
+                                y resolución de problemas de conectividad.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certification: Python -->
+                    <div class="card edu-card">
+                        <div class="edu-icon">
+                            <i class='bx bxl-python'></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">Noviembre 2024</span>
+                            <h2>Python Essentials 1</h2>
+                            <h3>Cisco Networking Academy & Python Institute</h3>
+                            <p>Fundamentos de programación en Python 3. Tipos de datos, estructuras de control,
+                                colecciones y funciones.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+    <script src="js/typewriter.js"></script>
+</body>
+
+</html>

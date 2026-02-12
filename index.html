@@ -4,374 +4,218 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portafolio Profesional de Neyll Franklin Vilchez Melendez - Desarrollador Full Stack e Ingeniero de Sistemas">
-    <title>Neyll Vilchez | Full Stack Developer</title>
+    <meta name="description" content="Portafolio Dashboard de Neyll Franklin Vilchez Melendez - Ingeniero de Sistemas">
+    <title>Neyll Vilchez | Portafolio Profesional</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo17.png">
     <!-- Icons -->
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <!-- Custom CSS -->
+    <style>
+        html,
+        body {
+            background-color: #050505;
+        }
+    </style>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!-- Navbar -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav__logo">Neyll<span>.dev</span></a>
-
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item">
-                        <a href="#home" class="nav__link active-link">Inicio</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link">Sobre mí</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link">Habilidades</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#portfolio" class="nav__link">Proyectos</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link">Contacto</a>
-                    </li>
-                </ul>
-
-                <!-- Close Button -->
-                <div class="nav__close" id="nav-close">
-                    <i class='bx bx-x'></i>
-                </div>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets/img/logo17.png" alt="Neyll Logo" class="sidebar__logo-icon">
+                <h2 class="sidebar__logo-text">Neyll<span>.dev</span></h2>
             </div>
 
-            <!-- Toggle Button -->
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-grid-alt'></i>
-            </div>
-        </nav>
-    </header>
 
-    <main class="main">
-        <!-- Home / Hero Section -->
-        <section class="home section" id="home">
-            <div class="home__container container grid">
-                <div class="home__data">
-                    <span class="home__greeting">Hola, soy</span>
-                    <h1 class="home__name">Neyll Franklin</h1>
-                    <h3 class="home__education">Y soy <span class="typed-text"></span></h3>
-                    <p class="home__description">
-                        Transformo ideas complejas en soluciones web elegantes y funcionales.
-                        Especializado en crear experiencias digitales de alto impacto.
-                    </p>
 
-                    <div class="home__buttons">
-                        <a href="#contact" class="button button--flex">
-                            Contáctame <i class='bx bx-send button__icon'></i>
-                        </a>
-                        <a href="#portfolio" class="button button--ghost">
-                            Ver Proyectos
-                        </a>
-                    </div>
-
-                    <div class="home__scroll">
-                        <a href="#about" class="home__scroll-button button--flex">
-                            <i class='bx bx-mouse home__scroll-icon'></i>
-                            <span class="home__scroll-name">Desliza abajo</span>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="home__handle">
-                    <img src="assets/img/profile_v4.png" alt="Neyll Franklin" class="home__img">
-                </div>
-
-                <div class="home__social">
-                    <a href="https://www.linkedin.com/in/neyll-franklin-vilchez-melendez-448b4a339/" target="_blank"
-                        class="home__social-link">
-                        <i class='bx bxl-linkedin-square'></i>
+            <ul class="sidebar__list">
+                <li class="sidebar__item active">
+                    <a href="index.html" class="sidebar__link">
+                        <i class='bx bxs-dashboard sidebar__icon'></i>
+                        <span>Resumen</span>
                     </a>
-                    <a href="https://www.facebook.com/profile.php?id=61586644197173&sfnsn=wa" target="_blank"
-                        class="home__social-link">
-                        <i class='bx bxl-facebook-square'></i>
+                </li>
+                <li class="sidebar__item">
+                    <a href="experience.html" class="sidebar__link">
+                        <i class='bx bx-briefcase-alt-2 sidebar__icon'></i>
+                        <span>Experiencia</span>
                     </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section class="about section" id="about">
-            <h2 class="section__title">Sobre Mí</h2>
-            <span class="section__subtitle">Mi introducción</span>
-
-            <div class="about__container container grid">
-                <!-- <img src="assets/img/about.jpg" alt="" class="about__img"> -->
-                <div class="about__data">
-                    <div class="about__group">
-                        <p class="about__description">
-                            Soy un <b>Desarrollador Full Stack</b> e <b>Ingeniero de Sistemas</b> apasionado por la
-                            tecnología y la innovación.
-                            Con una sólida formación técnica, me dedico a construir aplicaciones web escalables y
-                            eficientes.
-                            <br><br>
-                            Mi enfoque combina la lógica de la ingeniería con la creatividad del diseño frontend para
-                            entregar productos completos.
-                            Siempre estoy buscando aprender nuevas herramientas y metodologías para mejorar mi flujo de
-                            trabajo.
-                        </p>
-                        <a href="#contact" class="button button--flex">
-                            Hablemos <i class='bx bx-message-square-detail button__icon'></i>
-                        </a>
-                    </div>
-
-                    <div class="about__info">
-                        <div class="about__box">
-                            <i class='bx bx-award about__icon'></i>
-                            <h3 class="about__title">Experiencia</h3>
-                            <span class="about__subtitle">2+ Años</span>
-                        </div>
-                        <div class="about__box">
-                            <i class='bx bx-briefcase-alt about__icon'></i>
-                            <h3 class="about__title">Completado</h3>
-                            <span class="about__subtitle">10+ Proyectos</span>
-                        </div>
-                        <div class="about__box">
-                            <i class='bx bx-support about__icon'></i>
-                            <h3 class="about__title">Soporte</h3>
-                            <span class="about__subtitle">Online 24/7</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section class="skills section" id="skills">
-            <h2 class="section__title">Habilidades</h2>
-            <span class="section__subtitle">Mi nivel técnico</span>
-
-            <div class="skills__container container grid">
-                <!-- Frontend -->
-                <div class="skills__content">
-                    <h3 class="skills__title">Frontend Developer</h3>
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">HTML</h3>
-                                    <span class="skills__level">Avanzado</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">CSS</h3>
-                                    <span class="skills__level">Intermedio</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">JavaScript</h3>
-                                    <span class="skills__level">Intermedio</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Bootstrap/Tailwind</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">React</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Backend -->
-                <div class="skills__content">
-                    <h3 class="skills__title">Backend Developer</h3>
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">PHP</h3>
-                                    <span class="skills__level">Intermedio</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Node Js</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Python</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">MySQL</h3>
-                                    <span class="skills__level">Intermedio</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <h3 class="skills__name">Firebase</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio/Projects Section -->
-        <section class="work section" id="portfolio">
-            <h2 class="section__title">Proyectos</h2>
-            <span class="section__subtitle">Mis trabajos recientes</span>
-
-            <div class="work__container container grid">
-                <!-- Project 1 -->
-                <div class="work__card">
-                    <img src="assets/img/project_light_ecommerce.png" alt="E-commerce Aurum" class="work__img">
-                    <h3 class="work__title">Aurum & Co. E-commerce</h3>
-                    <a href="#" class="work__button">
-                        Ver Demo <i class='bx bx-right-arrow-alt work__icon'></i>
+                </li>
+                <li class="sidebar__item">
+                    <a href="education.html" class="sidebar__link">
+                        <i class='bx bx-book-bookmark sidebar__icon'></i>
+                        <span>Educación</span>
                     </a>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="work__card">
-                    <img src="assets/img/project_light_dashboard.png" alt="Admin Dashboard" class="work__img">
-                    <h3 class="work__title">Aethereal Analytics Dashboard</h3>
-                    <a href="#" class="work__button">
-                        Ver Demo <i class='bx bx-right-arrow-alt work__icon'></i>
+                </li>
+                <li class="sidebar__item">
+                    <a href="skills.html" class="sidebar__link">
+                        <i class='bx bx-bar-chart-alt-2 sidebar__icon'></i>
+                        <span>Habilidades</span>
                     </a>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="work__card">
-                    <img src="assets/img/project_light_finance.png" alt="Finance App" class="work__img">
-                    <h3 class="work__title">Aura Finance App</h3>
-                    <a href="#" class="work__button">
-                        Ver Demo <i class='bx bx-right-arrow-alt work__icon'></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="contact section" id="contact">
-            <h2 class="section__title">Contáctame</h2>
-            <span class="section__subtitle">Hablemos</span>
-
-            <div class="contact__container container grid">
-                <div class="contact__content">
-                    <h3 class="contact__title">Hablemos</h3>
-
-                    <div class="contact__info">
-                        <div class="contact__card">
-                            <i class='bx bx-mail-send contact__card-icon'></i>
-                            <h3 class="contact__card-title">Email</h3>
-                            <span class="contact__card-data">7562353321@untrm.edu.pe</span>
-                            <a href="mailto:7562353321@untrm.edu.pe" class="contact__button">Escríbeme <i
-                                    class='bx bx-right-arrow-alt contact__button-icon'></i></a>
-                        </div>
-                        <div class="contact__card">
-                            <i class='bx bxl-whatsapp contact__card-icon'></i>
-                            <h3 class="contact__card-title">Whatsapp</h3>
-                            <span class="contact__card-data">915 975 605</span>
-                            <a href="https://api.whatsapp.com/send?phone=51915975605&text=Hola! Vengo de tu portafolio."
-                                target="_blank" class="contact__button">Escríbeme <i
-                                    class='bx bx-right-arrow-alt contact__button-icon'></i></a>
-                        </div>
-                        <div class="contact__card">
-                            <i class='bx bxl-facebook contact__card-icon'></i>
-                            <h3 class="contact__card-title">Facebook</h3>
-                            <span class="contact__card-data">Neyll Franklin</span>
-                            <a href="https://www.facebook.com/profile.php?id=61586644197173&sfnsn=wa" target="_blank"
-                                class="contact__button">Visitar <i
-                                    class='bx bx-right-arrow-alt contact__button-icon'></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact__content">
-                    <h3 class="contact__title">Cuéntame tu proyecto</h3>
-
-                    <form action="" class="contact__form">
-                        <div class="contact__form-div">
-                            <label class="contact__form-tag">Nombres</label>
-                            <input type="text" placeholder="Inserta tu nombre" class="contact__form-input">
-                        </div>
-                        <div class="contact__form-div">
-                            <label class="contact__form-tag">Email</label>
-                            <input type="email" placeholder="Inserta tu email" class="contact__form-input">
-                        </div>
-                        <div class="contact__form-div contact__form-area">
-                            <label class="contact__form-tag">Proyecto</label>
-                            <textarea cols="30" rows="10" placeholder="Escribe tu proyecto"
-                                class="contact__form-input"></textarea>
-                        </div>
-                        <button class="button">Contactar</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer__container container">
-            <h1 class="footer__title">Neyll</h1>
-            <ul class="footer__list">
-                <li><a href="#about" class="footer__link">Sobre mí</a></li>
-                <li><a href="#portfolio" class="footer__link">Proyectos</a></li>
-                <li><a href="#skills" class="footer__link">Habilidades</a></li>
+                </li>
             </ul>
-            <div class="footer__social">
-                <a href="https://www.facebook.com/profile.php?id=61586644197173&sfnsn=wa" target="_blank"
-                    class="footer__social-link"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.linkedin.com/in/neyll-franklin-vilchez-melendez-448b4a339/" target="_blank"
-                    class="footer__social-link"><i class='bx bxl-linkedin'></i></a>
-            </div>
-            <span class="footer__copy">&#169; NeyllVilchez. Todos los derechos reservados.</span>
-        </div>
-    </footer>
+
+
+
+
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="topbar">
+                <div class="topbar__breadcrumbs">
+                    <div class="sidebar-toggle" id="sidebar-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
+                    <div class="breadcrumbs-text">
+                        <span class="text-muted">Portafolio</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <span class="active">Dashboard</span>
+                    </div>
+                </div>
+
+                <div class="topbar__actions">
+                    <div class="icon-btn"><i class='bx bx-help-circle'></i></div>
+                    <div class="icon-btn notification"><i class='bx bx-bell'></i></div>
+                    <img src="assets/img/profile_v5.png" alt="Profile" class="topbar__img">
+                    <a href="#contact" class="button button--share" id="share-btn">
+                        Compartir <i class='bx bx-share-alt'></i>
+                    </a>
+                </div>
+            </header>
+
+            <!-- Overview Section -->
+            <!-- Overview Section -->
+            <section class="overview" id="overview">
+                <div class="section-header">
+                    <div>
+                        <h1 class="page-title">Perfil Profesional</h1>
+                        <p class="page-subtitle">Ingeniero de Sistemas | Full Stack Developer</p>
+                    </div>
+                </div>
+
+                <!-- Hero / Bio Section -->
+                <div class="card card--main profile-card">
+                    <div class="card__content">
+                        <div class="profile-layout">
+                            <div class="profile-image-large">
+                                <img src="assets/img/profile_v5.png" alt="Neyll Franklin" class="hero-img">
+                                <div class="profile-socials">
+                                    <a href="https://www.linkedin.com/in/neyll-franklin-vilchez-melendez-448b4a339/"
+                                        target="_blank"><i class='bx bxl-linkedin'></i></a>
+                                    <a href="https://github.com/neyll" target="_blank"><i class='bx bxl-github'></i></a>
+                                    <a href="mailto:7562353321@untrm.edu.pe"><i class='bx bx-envelope'></i></a>
+                                </div>
+                            </div>
+                            <div class="profile-bio">
+                                <h2 id="typewriter-name"></h2>
+                                <span class="highlight-text" id="typewriter-role"></span>
+                                <p class="bio-text" id="typewriter-bio"></p>
+                                <p class="bio-text" style="display:none;" id="bio-content-source">
+                                    Egresado de Ingeniería de Sistemas por la UNTRM, <strong>Primer Puesto de
+                                        Promoción</strong>.
+                                    Desarrollador Full-Stack con experiencia en el análisis, diseño e implementación de
+                                    sistemas empresariales
+                                    para los sectores agrícola, comercial y de servicios.
+                                    <br><br>
+                                    Cuento con una aplicación móvil publicada en Google Play Store y sólidos
+                                    conocimientos en
+                                    <strong>Python, Java, C#, JavaScript y TypeScript</strong>. Especializado en bases
+                                    de datos SQL y NoSQL,
+                                    con enfoque en eficiencia, seguridad y escalabilidad. Destaco por mi capacidad de
+                                    análisis, resolución de problemas,
+                                    trabajo en equipo y adaptación a entornos tecnológicos exigentes.
+                                </p>
+
+                                <div class="profile-actions">
+                                    <a href="assets/cv.pdf" download class="button button--primary">
+                                        <i class='bx bxs-download'></i> Descargar CV
+                                    </a>
+                                    <a href="https://wa.me/51950299691" target="_blank" class="button button--whatsapp">
+                                        <i class='bx bxl-whatsapp'></i> Contactar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links Grid -->
+                <div class="cards-grid quick-links-grid">
+                    <!-- Link to Experience -->
+                    <a href="experience.html" class="summary-card">
+                        <div class="summary-icon icon-orange">
+                            <i class='bx bx-briefcase-alt-2'></i>
+                        </div>
+                        <div class="summary-content">
+                            <h3>Experiencia</h3>
+                            <span>+2 Años de Trayectoria</span>
+                            <ul class="mini-list">
+                                <li>Freelance Full-Stack</li>
+                                <li>Pacas Foods IT</li>
+                                <li>App "Taxi Ya"</li>
+                            </ul>
+                        </div>
+                        <i class='bx bx-right-arrow-alt summary-arrow'></i>
+                    </a>
+
+                    <!-- Link to Education -->
+                    <a href="education.html" class="summary-card">
+                        <div class="summary-icon icon-blue">
+                            <i class='bx bx-book-bookmark'></i>
+                        </div>
+                        <div class="summary-content">
+                            <h3>Educación</h3>
+                            <span>Ingeniería de Sistemas</span>
+                            <ul class="mini-list">
+                                <li>Primer Puesto UNTRM</li>
+                                <li>Egresado de Excelencia</li>
+                                <li>Investigación</li>
+                            </ul>
+                        </div>
+                        <i class='bx bx-right-arrow-alt summary-arrow'></i>
+                    </a>
+
+                    <!-- Link to Skills -->
+                    <a href="skills.html" class="summary-card">
+                        <div class="summary-icon icon-green">
+                            <i class='bx bx-code-alt'></i>
+                        </div>
+                        <div class="summary-content">
+                            <h3>Habilidades</h3>
+                            <span>Stack Tecnológico</span>
+                            <div class="tech-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">React</span>
+                                <span class="tag">SQL</span>
+                            </div>
+                        </div>
+                        <i class='bx bx-right-arrow-alt summary-arrow'></i>
+                    </a>
+                </div>
+
+            </section>
+        </main>
+    </div>
 
     <!-- Scroll Reveal -->
     <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- Typed.js -->
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-
     <!-- Main JS -->
     <script src="js/main.js"></script>
+    <script src="js/typewriter.js"></script>
 </body>
 
 </html>

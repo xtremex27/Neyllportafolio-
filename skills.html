@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio Dashboard de Neyll Franklin Vilchez Melendez - Ingeniero de Sistemas">
+    <title>Neyll Vilchez | Portafolio Profesional</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo17.png">
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        html,
+        body {
+            background-color: #050505;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets/img/logo17.png" alt="Neyll Logo" class="sidebar__logo-icon">
+                <h2 class="sidebar__logo-text">Neyll<span>.dev</span></h2>
+            </div>
+
+
+
+            <ul class="sidebar__list">
+                <li class="sidebar__item">
+                    <a href="index.html" class="sidebar__link">
+                        <i class='bx bxs-dashboard sidebar__icon'></i>
+                        <span>Resumen</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="experience.html" class="sidebar__link">
+                        <i class='bx bx-briefcase-alt-2 sidebar__icon'></i>
+                        <span>Experiencia</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="education.html" class="sidebar__link">
+                        <i class='bx bx-book-bookmark sidebar__icon'></i>
+                        <span>Educación</span>
+                    </a>
+                </li>
+                <li class="sidebar__item active">
+                    <a href="skills.html" class="sidebar__link">
+                        <i class='bx bx-bar-chart-alt-2 sidebar__icon'></i>
+                        <span>Habilidades</span>
+                    </a>
+                </li>
+            </ul>
+
+
+
+
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="topbar">
+                <div class="topbar__breadcrumbs">
+                    <div class="sidebar-toggle" id="sidebar-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
+                    <div class="breadcrumbs-text">
+                        <span class="text-muted">Portafolio</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <span class="active">Habilidades</span>
+                    </div>
+                </div>
+
+                <div class="topbar__actions">
+                    <div class="icon-btn"><i class='bx bx-help-circle'></i></div>
+                    <div class="icon-btn notification"><i class='bx bx-bell'></i></div>
+                    <img src="assets/img/profile_v5.png" alt="Profile" class="topbar__img">
+                    <a href="https://wa.me/51950299691" target="_blank" class="button button--whatsapp">
+                        <i class='bx bxl-whatsapp'></i> Contactar
+                    </a>
+                </div>
+            </header>
+
+            <!-- Skills Section -->
+            <section class="skills-page" id="skills">
+                <div class="section-header" style="margin-bottom: 3rem;">
+                    <div>
+                        <h1 class="page-title" id="typewriter-title">Habilidades Técnicas</h1>
+                        <p class="page-subtitle" id="typewriter-subtitle">Stack tecnológico y herramientas dominadas</p>
+                    </div>
+                </div>
+
+                <!-- Existing Chart & Wallet Section (Preserved & Adapted) -->
+                <div class="middle-grid">
+                    <!-- Skills "Wallet" Section -->
+                    <div class="card skills-panel">
+                        <div class="card__header-row">
+                            <h3>Áreas de Dominio</h3>
+                            <div class="wallet-info">
+                                <span>Overview</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-grid">
+                            <!-- Backend -->
+                            <div class="skill-card">
+                                <div class="skill-card__header">
+                                    <div class="skill-flag"><i class='bx bxl-python'></i></div>
+                                    <span class="skill-name">Backend</span>
+                                </div>
+                                <div class="skill-card__body">
+                                    <h3>Python / Java / C#</h3>
+                                    <span>Django, Flask, .NET</span>
+                                </div>
+                                <div class="skill-card__footer">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Frontend -->
+                            <div class="skill-card">
+                                <div class="skill-card__header">
+                                    <div class="skill-flag"><i class='bx bxl-javascript'></i></div>
+                                    <span class="skill-name">Frontend</span>
+                                </div>
+                                <div class="skill-card__body">
+                                    <h3>JS / TypeScript</h3>
+                                    <span>React, HTML5, CSS3</span>
+                                </div>
+                                <div class="skill-card__footer">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Mobile -->
+                            <div class="skill-card">
+                                <div class="skill-card__header">
+                                    <div class="skill-flag"><i class='bx bxl-android'></i></div>
+                                    <span class="skill-name">Móvil</span>
+                                </div>
+                                <div class="skill-card__body">
+                                    <h3>Android Nativo</h3>
+                                    <span>Java/Kotlin, Maps API</span>
+                                </div>
+                                <div class="skill-card__footer">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Data -->
+                            <div class="skill-card">
+                                <div class="skill-card__header">
+                                    <div class="skill-flag"><i class='bx bxs-data'></i></div>
+                                    <span class="skill-name">Base de Datos</span>
+                                </div>
+                                <div class="skill-card__body">
+                                    <h3>SQL & NoSQL</h3>
+                                    <span>Postgres, Mongo, Firebase</span>
+                                </div>
+                                <div class="skill-card__footer">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart Section -->
+                    <div class="card chart-panel">
+                        <div class="card__header-row">
+                            <div class="chart-info">
+                                <span>Balance Técnico</span>
+                                <h2>Full Stack</h2>
+                            </div>
+                            <div class="chart-toggles">
+                                <span class="badge active">Nivel</span>
+                            </div>
+                        </div>
+
+                        <!-- Chart Vis -->
+                        <div class="bar-chart-container">
+                            <div class="y-axis">
+                                <span>Adv</span>
+                                <span>Int</span>
+                                <span>Bas</span>
+                            </div>
+                            <div class="bars-wrapper">
+                                <div class="bar-group">
+                                    <div class="bar" style="height: 90%;" data-level="90%">
+                                        <div class="bar-glow"></div>
+                                        <div class="bar-tooltip"><span>Python</span></div>
+                                    </div>
+                                    <span>Py</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar" style="height: 85%;" data-level="85%">
+                                        <div class="bar-glow"></div>
+                                        <div class="bar-tooltip"><span>Java</span></div>
+                                    </div>
+                                    <span>Java</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar" style="height: 80%;" data-level="80%">
+                                        <div class="bar-glow"></div>
+                                        <div class="bar-tooltip"><span>JS/TS</span></div>
+                                    </div>
+                                    <span>JS</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar" style="height: 75%;" data-level="75%">
+                                        <div class="bar-glow"></div>
+                                        <div class="bar-tooltip"><span>SQL</span></div>
+                                    </div>
+                                    <span>DB</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar" style="height: 70%;" data-level="70%">
+                                        <div class="bar-glow"></div>
+                                        <div class="bar-tooltip"><span>C#</span></div>
+                                    </div>
+                                    <span>C#</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Skills Grid -->
+                <div class="skills-detailed-grid">
+
+                    <!-- Card 1: Languages -->
+                    <div class="card skill-cat-card">
+                        <h4><i class='bx bx-code-curly'></i> Lenguajes de Programación</h4>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">C++ (Básico)</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Frameworks -->
+                    <div class="card skill-cat-card">
+                        <h4><i class='bx bx-layer'></i> Frameworks & Librerías</h4>
+                        <div class="tech-tags">
+                            <span class="tag">Django</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">.NET</span>
+                            <span class="tag">Bootstrap</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Databases -->
+                    <div class="card skill-cat-card">
+                        <h4><i class='bx bxs-data'></i> Bases de Datos</h4>
+                        <div class="tech-tags">
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Tools -->
+                    <div class="card skill-cat-card">
+                        <h4><i class='bx bx-wrench'></i> Herramientas & DevOps</h4>
+                        <div class="tech-tags">
+                            <span class="tag">Git / GitHub</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">AWS (EC2, S3) - Básico</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Postman</span>
+                            <span class="tag">VS Code</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Soft Skills (Spans full on small grids, or fits in flow) -->
+                    <div class="card skill-cat-card">
+                        <h4><i class='bx bx-user-check'></i> Habilidades Blandas</h4>
+                        <div class="tech-tags">
+                            <span class="tag highlight">Comunicación Efectiva</span>
+                            <span class="tag highlight">Trabajo en Equipo</span>
+                            <span class="tag highlight">Resolución de Problemas</span>
+                            <span class="tag highlight">Adaptabilidad</span>
+                            <span class="tag highlight">Liderazgo</span>
+                            <span class="tag highlight">Pensamiento Crítico</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+    <script src="js/typewriter.js"></script>
+</body>
+
+</html>

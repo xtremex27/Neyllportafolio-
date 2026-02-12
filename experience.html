@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio Dashboard de Neyll Franklin Vilchez Melendez - Ingeniero de Sistemas">
+    <title>Neyll Vilchez | Portafolio Profesional</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo17.png">
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        html,
+        body {
+            background-color: #050505;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets/img/logo17.png" alt="Neyll Logo" class="sidebar__logo-icon">
+                <h2 class="sidebar__logo-text">Neyll<span>.dev</span></h2>
+            </div>
+
+
+
+            <ul class="sidebar__list">
+                <li class="sidebar__item">
+                    <a href="index.html" class="sidebar__link">
+                        <i class='bx bxs-dashboard sidebar__icon'></i>
+                        <span>Resumen</span>
+                    </a>
+                </li>
+                <li class="sidebar__item active">
+                    <a href="experience.html" class="sidebar__link">
+                        <i class='bx bx-briefcase-alt-2 sidebar__icon'></i>
+                        <span>Experiencia</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="education.html" class="sidebar__link">
+                        <i class='bx bx-book-bookmark sidebar__icon'></i>
+                        <span>Educación</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="skills.html" class="sidebar__link">
+                        <i class='bx bx-bar-chart-alt-2 sidebar__icon'></i>
+                        <span>Habilidades</span>
+                    </a>
+                </li>
+            </ul>
+
+
+
+
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="topbar">
+                <div class="topbar__breadcrumbs">
+                    <div class="sidebar-toggle" id="sidebar-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
+                    <div class="breadcrumbs-text">
+                        <span class="text-muted">Portafolio</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <span class="active">Experiencia</span>
+                    </div>
+                </div>
+
+                <div class="topbar__actions">
+                    <div class="icon-btn"><i class='bx bx-help-circle'></i></div>
+                    <div class="icon-btn notification"><i class='bx bx-bell'></i></div>
+                    <img src="assets/img/profile_v5.png" alt="Profile" class="topbar__img">
+                    <a href="https://wa.me/51950299691" target="_blank" class="button button--whatsapp">
+                        <i class='bx bxl-whatsapp'></i> Contactar
+                    </a>
+                </div>
+            </header>
+
+            <!-- Experience Section -->
+            <section class="experience-section" id="experience">
+                <div class="section-header" style="margin-bottom: 3rem;">
+                    <div>
+                        <h1 class="page-title" id="typewriter-title">Experiencia Laboral</h1>
+                        <p class="page-subtitle" id="typewriter-subtitle">Trayectoria profesional y proyectos destacados
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-list" id="page-content">
+                    <!-- Job 1 -->
+                    <div class="card job-card">
+                        <div class="card__header">
+                            <div class="job-icon">
+                                <i class='bx bx-code-block'></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Desarrollador Full-Stack</h3>
+                                <span class="company">Freelance</span>
+                            </div>
+                            <span class="badge-up">Enero 2024 - Actualidad</span>
+                        </div>
+                        <div class="card__body">
+                            <p class="job-description">Desarrollo de sistemas empresariales para sectores agrícola,
+                                comercial y de servicios.</p>
+                            <ul class="job-details">
+                                <li><i class='bx bx-check'></i> <span>Diseño e implementación de arquitecturas backend
+                                        escalables con <strong>Django, Flask y C#</strong>.</span></li>
+                                <li><i class='bx bx-check'></i> <span>Desarrollo frontend con
+                                        <strong>JavaScript/TypeScript</strong>, interfaces responsive.</span>
+                                </li>
+                                <li><i class='bx bx-check'></i> <span>Gestión de bases de datos: <strong>PostgreSQL,
+                                            MongoDB,
+                                            Firebase, SQL Server</strong>.</span></li>
+                                <li><i class='bx bx-check'></i> <span>Aplicación de taxi publicada en Google Play Store
+                                        llamada <strong>TAXI YA</strong> (geolocalización, notificaciones push).</span>
+                                </li>
+                                <li><i class='bx bx-check'></i> <span>Integración de APIs REST y servicios externos
+                                        (Google
+                                        Maps, Firebase).</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="card job-card">
+                        <div class="card__header">
+                            <div class="job-icon color-2">
+                                <i class='bx bx-support'></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Practicante TI</h3>
+                                <span class="company">PACAS FOODS S.A.C.</span>
+                            </div>
+                            <span class="badge-up">Mayo - Noviembre 2025</span>
+                        </div>
+                        <div class="card__body">
+                            <p class="job-description">Soporte técnico integral y mantenimiento de infraestructura
+                                tecnológica.</p>
+                            <ul class="job-details">
+                                <li><i class='bx bx-check'></i> Soporte técnico en el área de Tecnologías de la
+                                    Información.</li>
+                                <li><i class='bx bx-check'></i> Implementación y configuración de sistemas informáticos.
+                                </li>
+                                <li><i class='bx bx-check'></i> Mantenimiento de infraestructura tecnológica.</li>
+                                <li><i class='bx bx-check'></i> Resolución de incidencias técnicas y soporte a usuarios.
+                                </li>
+                                <li><i class='bx bx-check'></i> Documentación de procesos y procedimientos técnicos.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="card job-card">
+                        <div class="card__header">
+                            <div class="job-icon color-3">
+                                <i class='bx bx-list-check'></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Inventariado de Bienes</h3>
+                                <span class="company">Municipalidad Provincial de Chachapoyas</span>
+                            </div>
+                            <span class="badge-up">Enero 2024 (30 días)</span>
+                        </div>
+                        <div class="card__body">
+                            <p class="job-description">Gestión y control de activos tecnológicos institucionales.</p>
+                            <ul class="job-details">
+                                <li><i class='bx bx-check'></i> Toma de inventario físico de bienes patrimoniales
+                                    institucionales.</li>
+                                <li><i class='bx bx-check'></i> Registro y clasificación de activos mediante sistemas
+                                    informáticos.</li>
+                                <li><i class='bx bx-check'></i> Generación de reportes de inventario y documentación.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+    <script src="js/typewriter.js"></script>
+</body>
+
+</html>
